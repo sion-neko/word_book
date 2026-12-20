@@ -10,12 +10,14 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.sionneko.wordbook",
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDevelopmentRegion": "ja",
+        "CFBundleLocalizations": ["ja"]
       }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#51B3FE",
+        "backgroundColor": "#38AEFD",
         "foregroundImage": "./assets/android-icon-foreground.png"
       },
       "predictiveBackGestureEnabled": false
